@@ -2,8 +2,8 @@
 
 COMMODITY_NAME = "silver"
 
-START_DATE = "2025-09-01"
-END_DATE = "2025-12-31"
+START_DATE = "2026-01-01"
+END_DATE = "2026-03-18"
 
 # 第一版先手动放几个股票
 STOCK_POOL = {
