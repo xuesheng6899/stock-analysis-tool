@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# 虚拟环境
+.venv/
+
+# VS Code
+.vscode/
+
+# 环境变量
+.env
+
+# 系统文件
+.DS_Store
