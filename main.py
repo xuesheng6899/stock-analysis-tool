@@ -156,3 +156,4 @@ if __name__ == "__main__":
     main()
 
     #export TUSHARE_TOKEN="72917667c31de5e4bb5aa76c90c7b21ba22860c61f4edf889e6c032b"
+    #source .venv/bin/activate
