@@ -32,3 +32,23 @@ def merge_on_date(
 
     merged = merged.dropna(subset=["commodity_return", "stock_return"]).reset_index(drop=True)
     return merged
+
+
+def merge_price_and_fundamental(
+    price_df: pd.DataFrame,
+    fundamental_df: pd.DataFrame,
+) -> pd.DataFrame:
+    """
+    将日频股价和低频财务数据按日期对齐
+    """
+    p = price_df.copy().sort_values("date")
+    f = fundamental_df.copy().sort_values("date")
+
+    merged = pd.merge_asof(
+        p,
+        f,
+        on="date",
+        direction="backward"
+    )
+
+    return merged
